@@ -24,4 +24,4 @@ At this stage, you should
 
 Have created a template Trello board that you will be using as the admin panel for your queue
 Know your API Key, API Token and Board ID
-You are now ready for the next step: [Deploy To Netlify](https://github.com/datagovsg/hackathon-queue/wiki/deploy-to-netlify)
+You are now ready for the next step: [Deploy To Netlify](https://github.com/comatrix-1/hyqueue/wiki/Deploy-to-Netlify)

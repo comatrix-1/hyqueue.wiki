@@ -16,4 +16,4 @@ Please ensure that you have created an account on at least 1, 2 and 3 before pro
 Summary
 At this stage, you should have accounts created and ready for 1, 2 and 3. 
 
-You are now ready for the next step: [Configuring Trello](https://github.com/datagovsg/hackathon-queue/wiki/Configuring-Trello)
+You are now ready for the next step: [Configuring Trello](https://github.com/comatrix-1/hyqueue/wiki/Configuring-Trello)

@@ -1,9 +1,5 @@
 # Table of Contents
 
-## Quickstart Guide
-
-* [Quickstart: Instructions](https://github.com/opengovsg/queuesg/wiki/Quickstart:-Instructions)
-
 ## Self-hosted Guide
 
 * [Getting Started](https://github.com/opengovsg/queuesg/wiki/Getting-Started)

@@ -1,4 +1,4 @@
-Welcome to HyQueue wiki! This Getting Started guide will get you up and running in approximately ten (10) minutes.
+## Welcome to HyQueue wiki! This Getting Started guide will get you up and running in approximately ten (10) minutes.
 
 # Requirements
 Before we start, you will need to set up an account on these third-party platforms:
@@ -12,8 +12,7 @@ For Trello and Netlify, they offer a very generous free tier that should suffice
 
 Please ensure that you have created an account on at least 1, 2 and 3 before proceeding.
 
-
-Summary
+# Summary
 At this stage, you should have accounts created and ready for 1, 2 and 3. 
 
 You are now ready for the next step: [Configuring Trello](https://github.com/comatrix-1/hyqueue/wiki/Configuring-Trello)

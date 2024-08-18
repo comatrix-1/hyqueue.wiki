@@ -1,4 +1,4 @@
-## Welcome to HyQueue wiki! This Getting Started guide will get you up and running in approximately ten (10) minutes.
+Welcome to HyQueue wiki! This Getting Started guide will get you up and running in approximately ten (10) minutes.
 
 # Requirements
 Before we start, you will need to set up an account on these third-party platforms:

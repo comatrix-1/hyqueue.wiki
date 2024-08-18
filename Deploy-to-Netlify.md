@@ -30,11 +30,11 @@ Permissions that the admin panel will have to interact with your Trello board. D
 Redirect Url
 URL to redirect the user to after the user authorises on Trello. e.g. https://example.com/admin/callback
 Trello Board ID
-Trello board ID from the [previous step](https://github.com/opengovsg/queuesg/wiki/Configuring-Trello#3-get-the-api-key-api-token-and-board-id)
+Trello board ID from the [previous step](https://github.com/comatrix-1/hyqueue/wiki/Configuring-Trello#3-get-the-api-key-api-token-and-board-id)
 Trello API Key
-Trello API Key from the [previous step](https://github.com/opengovsg/queuesg/wiki/Configuring-Trello#3-get-the-api-key-api-token-and-board-id)
+Trello API Key from the [previous step](https://github.com/comatrix-1/hyqueue/wiki/Configuring-Trello#3-get-the-api-key-api-token-and-board-id)
 Trello API Token
-Trello API Token from the [previous step](https://github.com/opengovsg/queuesg/wiki/Configuring-Trello#3-get-the-api-key-api-token-and-board-id)
+Trello API Token from the [previous step](https://github.com/comatrix-1/hyqueue/wiki/Configuring-Trello#3-get-the-api-key-api-token-and-board-id)
 Refresh Interval (in milliseconds)
 How frequently the website refreshes to reflect the latest queue number. Defaults to 5000 i.e. 5 seconds
 
@@ -69,4 +69,4 @@ At this stage, you should
 Have deployed a queue website on Netlify
 Cloned this GitHub repository into your own account
 Visited your new queue Website. Hurray!
-You are now ready for the next step: [Configuring Your New Queue](https://github.com/opengovsg/queuesg/wiki/configuring-your-new-queue)
+You are now ready for the next step: [Configuring Your New Queue](https://github.com/comatrix-1/hyqueue/wiki/Configuring-Your-New-Queue)

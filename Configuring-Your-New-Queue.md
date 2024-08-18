@@ -7,7 +7,7 @@ If you are happy with a random URL, please feel free to skip this step.
 Changing the Project Name in Netlify
 By default, Netlify automatically generated a name for your site. Let’s update that by visiting the "settings" tab and clicking “Change site name”:
 
-Netlify Change Site Name
+![Netlify Change Site Name](https://github.com/comatrix-1/hyqueue/blob/develop/wiki/assets/netlify-change-site-name.png)
 
 Changing the Subdomain Name in Netlify
 By default, Netlify creates a random subdomain e.g. love-hope-game.netlify.app.

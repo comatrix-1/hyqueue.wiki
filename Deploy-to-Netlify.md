@@ -8,6 +8,8 @@ The button below will launch a simple wizard on Netlify to help guide you in dep
 # 2. Select "Connect To Github"
 Login and authorise Netlify for access to your GitHub account.
 
+![Netlify Connect to Github](https://github.com/comatrix-1/hyqueue/blob/develop/wiki/assets/netlify-connect-to-github.png)
+
 Pro Tips:
 
 Before Netlify deploys the website, it will clone (or in engineering terms, fork) this repository into your GitHub Account.

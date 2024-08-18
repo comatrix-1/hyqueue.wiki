@@ -8,6 +8,8 @@ If you have not created a Trello account, please do so at https://trello.com/ be
 * 1 list where name contains [MISSED] - this will be the missed queue, for those who were not around when their queue number was called.
 * 1+ lists where name contains [ALERT] - these will contain the tickets currently at each server/ counter/ booth.
 
+![](https://github.com/comatrix-1/hyqueue/blob/develop/wiki/assets/trello-board.png)
+
 Pro Tips:
 
 Choosing a board name that is short and easy to read.

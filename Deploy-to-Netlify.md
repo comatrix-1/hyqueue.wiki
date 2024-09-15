@@ -81,4 +81,4 @@ At this stage, you should
 1. Cloned this GitHub repository into your own account
 1. Visited your new queue Website. Hurray!
 
-You are now ready for the next step: [Configuring Your New Queue](https://github.com/comatrix-1/hyqueue/wiki/Configuring-Your-New-Queue)
+You are now ready for the next step: [Additional Trello Configurations](https://github.com/comatrix-1/hyqueue/wiki/Additional-Trello-Configurations)

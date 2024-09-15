@@ -5,4 +5,5 @@
 * [Getting Started](https://github.com/comatrix-1/hyqueue/wiki/Getting-Started)
 * [Configuring Trello](https://github.com/comatrix-1/hyqueue/wiki/Configuring-Trello)
 * [Deploy to Netlify](https://github.com/comatrix-1/hyqueue/wiki/Deploy-to-Netlify)
+* [Additional Trello Configurations](https://github.com/comatrix-1/hyqueue/wiki/Additional-Trello-Configurations)
 * [Configuring Your New Queue](https://github.com/comatrix-1/hyqueue/wiki/Configuring-Your-New-Queue)

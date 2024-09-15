@@ -25,7 +25,7 @@ a. To retrieve the API Key and API Token, please refer to and complete the walkt
 
 b. To retrieve the Board ID, you can look at the URL of your board, which would look similar to https://trello.com/b/zlksMWQT/mps. Note that the board ID in this instance is "**zlksMWQT**"
 
-c. To allow Trello to accept API requests, add the URL of the application e.g. [https://example.com](https://example.com/) into API key -> Allowed Origins at https://trello.com/power-ups/admin.
+c. To allow Trello to accept API requests, add the URL of the application e.g. https://example.netlify.app into API key -> Allowed Origins at https://trello.com/power-ups/admin.
 
 # Summary
 At this stage, you should

@@ -8,3 +8,7 @@
 * [Additional Trello Configurations](https://github.com/comatrix-1/hyqueue/wiki/Additional-Trello-Configurations)
 * [Queue Setup](https://github.com/comatrix-1/hyqueue/wiki/Queue-Setup)
 * [Configuring Your New Queue](https://github.com/comatrix-1/hyqueue/wiki/Configuring-Your-New-Queue)
+
+## Usage
+* [Queue Administration](https://github.com/comatrix-1/hyqueue/wiki/Queue-administration)
+* [Queue Up](https://github.com/comatrix-1/hyqueue/wiki/Queue-Up)

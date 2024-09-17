@@ -14,3 +14,5 @@ Log in to the admin panel at /admin e.g. htp://example.com/admin, and the page s
 * Ticket prefix: appends a prefix to the start of the Trello cards, doesn't affect functionality. This could possibly be used for tagging during different periods.
 * Wait time per ticket: shows the estimate to the user in queue for estimated waiting time.
 * Opening hours: Take note of time zone. The queue is closed by default if no opening hours are set. 
+
+Now your queue is ready!  [Configuring Your New Queue](https://github.com/comatrix-1/hyqueue/wiki/Configuring-Your-New-Queue)

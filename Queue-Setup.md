@@ -4,7 +4,7 @@
 3. Link to privacy policy page (optional)
 
 # Queue admin
-Log in to the admin panel at /admin e.g. htp://example.com/admin, and the page should prompt you to login. Using the Trello board ID, let the application connect to your Trello board. Once authenticated, head to /admin if not already there, and continue with queue setup.
+Log in to the admin panel at /admin/login e.g. htp://example.com/admin/login, and the page should prompt you to login. Using the Trello board ID, let the application connect to your Trello board. Once authenticated, head to /admin if not already there, and continue with queue setup.
 
 ![Admin index page](https://github.com/comatrix-1/hyqueue/blob/develop/wiki/assets/page-admin-index.png)
 

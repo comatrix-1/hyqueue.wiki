@@ -3,7 +3,7 @@ In this step, we will clone the repository into your GitHub account and deploy t
 # 1. Click to "Deploy to Netlify"
 The button below will launch a simple wizard on Netlify to help guide you in deploying your new Queue website
 
-[Deploy to Netlify](https://app.netlify.com/start/deploy?repository=https://github.com/comatrix-1/hyqueue#IS_PUBLIC_BOARD=false&NEXT_PUBLIC_WAIT_TIME_MINS=3&NEXT_PUBLIC_REFRESH_INTERVAL=5000&NEXT_PUBLIC_TRELLO_BOARD_ID=replace_me&TRELLO_KEY=replace_me&TRELLO_TOKEN=replace_me&SCOPES=read,write)
+[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/comatrix-1/hyqueue)
 
 # 2. Select "Connect To Github"
 Login and authorise Netlify for access to your GitHub account.
@@ -23,17 +23,17 @@ _Where VARIABLE NAME is declared in brackets (), they are required_
 **Repository Name**
 The name of the cloned/forked Github Repository in your account.
 
-**App Name**
-Name of the application
+**Application Name** (APP_NAME)
+Name of the application. This helps Trello identify the application.
 
-**Expiration Duration**
+**Authorisation Token Duration** (EXPIRATION_DURATION)
 Duration of the admin login token. This determines how you long after you login before you need to login again. Default: 1hour
 
-**Scopes** (SCOPES)
+**Trello Scopes** (SCOPES)
 Permissions that the admin panel will have to interact with your Trello board. Default: read,write
 
-**Redirect Url** (REDIRECT_URL)
-URL to redirect the user to after the user authorises on Trello. e.g. https://example.com/admin/callback
+**Admin Callback Url** (REDIRECT_URL)
+URL to redirect the user to after the user authorises on Trello. e.g. https://example.com/admin/callback. This is typically the same domain as where your application is hosted at, e.g. on Netlify.
 
 **Trello Board ID** (NEXT_PUBLIC_TRELLO_BOARD_ID)
 Trello board ID from the [previous step](https://github.com/comatrix-1/hyqueue/wiki/Configuring-Trello#3-get-the-api-key-api-token-and-board-id)

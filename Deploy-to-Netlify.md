@@ -44,6 +44,8 @@ Permissions that the admin panel will have to interact with your Trello board. D
 **Admin Callback Url** (REDIRECT_URL)
 URL to redirect the user to after the user authorises on Trello. e.g. https://example.com/admin/callback. This is typically the same domain as where your application is hosted at, e.g. on Netlify.
 
+Note that you should leave it blank for now, and come back to fill it later.
+
 **Trello Board ID** (NEXT_PUBLIC_TRELLO_BOARD_ID)
 Trello board ID from the [previous step](https://github.com/comatrix-1/hyqueue/wiki/Configuring-Trello#3-get-the-api-key-api-token-and-board-id)
 

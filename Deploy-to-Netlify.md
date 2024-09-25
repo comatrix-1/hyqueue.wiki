@@ -3,7 +3,16 @@ In this step, we will clone the repository into your GitHub account and deploy t
 # 1. Click to "Deploy to Netlify"
 The button below will launch a simple wizard on Netlify to help guide you in deploying your new Queue website
 
+Click the below button to deploy with blanks for environment variables:
+
 [![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/comatrix-1/hyqueue)
+
+Or this button to deploy with default values for environment variables:
+
+[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/opengovsg/queuesg#IS_PUBLIC_BOARD=false&NEXT_PUBLIC_WAIT_TIME_MINS=3&NEXT_PUBLIC_REFRESH_INTERVAL=5000&NEXT_PUBLIC_TRELLO_BOARD_ID=replace_me&TRELLO_KEY=replace_me&TRELLO_TOKEN=replace_me&SCOPES=read,write)
+
+Refer to step 3 for environment variables configuration
+
 
 # 2. Select "Connect To Github"
 Login and authorise Netlify for access to your GitHub account.

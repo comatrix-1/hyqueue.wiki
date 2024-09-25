@@ -3,15 +3,15 @@ In this step, we will clone the repository into your GitHub account and deploy t
 # 1. Click to "Deploy to Netlify"
 The button below will launch a simple wizard on Netlify to help guide you in deploying your new Queue website
 
-Click the below button to deploy with blanks for environment variables:
-
-[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/comatrix-1/hyqueue)
-
-Or this button to deploy with default values for environment variables:
+Use this button to deploy with default values (template) for environment variables:
 
 [![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/opengovsg/queuesg#IS_PUBLIC_BOARD=false&NEXT_PUBLIC_WAIT_TIME_MINS=3&NEXT_PUBLIC_REFRESH_INTERVAL=5000&NEXT_PUBLIC_TRELLO_BOARD_ID=replace_me&TRELLO_KEY=replace_me&TRELLO_TOKEN=replace_me&SCOPES=read,write)
 
-Refer to step 3 for environment variables configuration
+Or this below button to deploy with blanks for environment variables:
+
+[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/comatrix-1/hyqueue)
+
+Refer to step 3 for environment variables configuration.
 
 
 # 2. Select "Connect To Github"
@@ -44,7 +44,7 @@ Permissions that the admin panel will have to interact with your Trello board. D
 **Admin Callback Url** (REDIRECT_URL)
 URL to redirect the user to after the user authorises on Trello. e.g. https://example.com/admin/callback. This is typically the same domain as where your application is hosted at, e.g. on Netlify.
 
-Note that you should leave it blank for now, and come back to fill it later.
+Note that you could input some placeholder instead of leaving it blank, so that it is easier to change later.
 
 **Trello Board ID** (NEXT_PUBLIC_TRELLO_BOARD_ID)
 Trello board ID from the [previous step](https://github.com/comatrix-1/hyqueue/wiki/Configuring-Trello#3-get-the-api-key-api-token-and-board-id)
@@ -81,9 +81,10 @@ Once it is up, you will see your site on the Netlify Dashboard that is similar t
 
 Visit the URL listed under your Netlify App name to see your new website. In the case above, the URL is "https://gifted-carson-0386a7.netlify.app/"
 
-**Pro Tips:**
+# 5. Input callback URL in environment variables
+Now that you have the URL of your application, go to the environment variables settings in Netlify and input the environment variable.
 
-Don't like the name or URL of your website? No worries. We will guide you how to change that in the next step.
+For example, if your Netlify application is deployed at "https://gifted-carson-0386a7.netlify.app/", add (or edit, if you declared it previously) an environment variable with the key "**REDIRECT_URL**" and the value "**https://gifted-carson-0386a7.netlify.app/admin/callback**". Leave the other fields as is and save.
 
 # Summary
 At this stage, you should

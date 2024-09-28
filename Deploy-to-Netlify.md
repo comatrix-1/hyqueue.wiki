@@ -86,7 +86,7 @@ Now that you have the URL of your application, go to the environment variables s
 
 ![Netlify Environment Variables](https://github.com/comatrix-1/hyqueue/blob/develop/wiki/assets/netlify-environment-variables.png)
 
-For example, if your Netlify application is deployed at "https://gifted-carson-0386a7.netlify.app/", add (or edit, if you declared it previously) an environment variable with the key "**REDIRECT_URL**" and the value "**https://gifted-carson-0386a7.netlify.app/admin/callback**". Leave the other fields as is and save.
+For example, if your Netlify application is deployed at "https://gifted-carson-0386a7.netlify.app/", add (or edit, if you declared it previously) an environment variable with the key "**REDIRECT_URL**" and the value "**https://gifted-carson-0386a7.netlify.app/admin/callback**". Leave the other fields as is and save. Head to the 'Deploy' tab and re-deploy for the updated environment variables to take effect.
 
 # Summary
 At this stage, you should

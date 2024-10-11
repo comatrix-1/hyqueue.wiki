@@ -16,3 +16,5 @@ You can change a site’s default Netlify subdomain by selecting the Options but
 
 # Custom Domain Name
 If you want to use a custom domain name e.g. queue.example.com, you can follow the documentation found here to configure a custom domain name: https://docs.netlify.com/domains-https/custom-domains/#assign-a-domain-to-a-site
+
+Optionally set up SMS notifications for users: https://github.com/comatrix-1/hyqueue/wiki/Setup-SMS-Notifications

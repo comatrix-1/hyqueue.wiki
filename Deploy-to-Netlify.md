@@ -27,7 +27,8 @@ This means that you could modify the code in your GitHub account and launch the 
 
 # 3. Add Your Configurations and Click "Save & Deploy"
 ### Available Configurations (VARIABLE NAME)
-_Where VARIABLE NAME is declared in brackets (), they are required_
+- _Where VARIABLE NAME is declared in brackets (), they are required_
+- _Refer to [https://developer.atlassian.com/cloud/trello/guides/rest-api/authorization/](https://developer.atlassian.com/cloud/trello/guides/rest-api/authorization/) for the latest Trello authorization options._
 
 **Repository Name**
 The name of the cloned/forked Github Repository in your account.

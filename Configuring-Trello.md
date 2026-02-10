@@ -15,19 +15,45 @@ b. Type a board name and click "Create".
 
 ![](https://github.com/comatrix-1/hyqueue/blob/develop/wiki/assets/trello-board.png)
 
-**Pro Tips:**
+# 3. Add queue system metadata to board description
+On the page of your board, find the **About This Board** button and add the following JSON as your description. You'll be able to configure these from the `/admin` page later on.
 
-Choosing a board name that is short and easy to read.
-The length of the name should ideally be less than 30 characters long.
+```
+{
+  "name": "Queue Name",
+  "registrationFields": ["name"],
+  "categories": [],
+  "feedbackLink": "http://test.com",
+  "privacyPolicyLink": "http://test.com",
+  "waitTimePerTicket": 3,
+  "openingHours": [
+    { "day": "Monday", "startHour": "00:00", "endHour": "23:00" },
+    { "day": "Tuesday", "startHour": "00:00", "endHour": "23:00" },
+    { "day": "Wednesday", "startHour": "00:00", "endHour": "23:00" },
+    { "day": "Thursday", "startHour": "00:00", "endHour": "23:00" },
+    { "day": "Friday", "startHour": "00:00", "endHour": "23:00" },
+    { "day": "Saturday", "startHour": "00:00", "endHour": "23:00" },
+    { "day": "Sunday", "startHour": "00:00", "endHour": "23:00" }
+  ],
+  "ticketPrefix": "test",
+  "isQueueClosed": true,
+  "openingHoursTimeZone": "Asia/Singapore"
+}
+```
+
+**Pro Tips:** 
+
+Choose a board name that is short and easy to read. The length of the name should ideally be less than 30 characters long.
 
 # 3. Get the API key, API token and Board ID
 a. To retrieve the API Key and API Token, please refer to and complete the walkthrough found in the section titled "**Authentication and Authorization**" at https://developer.atlassian.com/cloud/trello/guides/rest-api/api-introduction.
 
-b. To retrieve the Board ID, you can look at the URL of your board, which would look similar to https://trello.com/b/zlksMWQT/mps. Note that the board ID in this instance is "**zlksMWQT**"
+b. To retrieve the Board ID, you can look at the URL of your board, which would look similar to https://trello.com/b/zlksMWQT/mps.
 
 # Summary
 At this stage, you should
 
-Have created a template Trello board that you will be using as the admin panel for your queue
-Know your API Key, API Token and Board ID
+* Have created a template Trello board that you will be using as the admin panel for your queue
+* Know your API Key, API Token and Board ID
+
 You are now ready for the next step: [Deploy To Netlify](https://github.com/comatrix-1/hyqueue/wiki/Deploy-to-Netlify)

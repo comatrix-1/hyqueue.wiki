@@ -48,6 +48,12 @@ Choose a board name that is short and easy to read. The length of the name shoul
 # 3. Get the API key, API token and Board ID
 a. To retrieve the API Key and API Token, please refer to and complete the walkthrough found in the section titled "**Authentication and Authorization**" at https://developer.atlassian.com/cloud/trello/guides/rest-api/api-introduction.
 
+## Trello API key
+![Trello API key](https://github.com/comatrix-1/hyqueue/blob/master/wiki/assets/trello-api-key.png)
+
+## Trello token
+![Trello token](https://github.com/comatrix-1/hyqueue/blob/master/wiki/assets/trello-token.png)
+
 b. To retrieve the Board ID, you can look at the URL of your board, which would look similar to https://trello.com/b/zlksMWQT/mps.
 
 # Summary
